@@ -1,6 +1,7 @@
 <div align="center">
 
   <img src="https://github.com/xsh-01/ESET-KeyGen/blob/main/img/logo_alt.png?raw=true" alt="logo"/>
+  
   ![Version](https://img.shields.io/badge/version-1.5.5.7-gold)
   ![Last test](https://img.shields.io/badge/last_test-26.07.2025_04:50_UTC+3-blue)
 
