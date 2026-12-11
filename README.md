@@ -17,8 +17,6 @@ The authors and contributors are not responsible for any misuse or damage caused
 
 Use at your own risk and only on systems you own or have explicit permission to test.
 
----
-
 </div>
 
 ---
