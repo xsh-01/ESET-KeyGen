@@ -52,8 +52,8 @@ on:
         type: choice
         options:
           - main
-          - test
-        default: main
+          - working
+        default: working
 
 jobs:
   generate-account-and-key:
