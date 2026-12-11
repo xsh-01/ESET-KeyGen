@@ -4,6 +4,7 @@
   
   ![Version](https://img.shields.io/badge/version-1.5.5.7-gold)
   ![Last test](https://img.shields.io/badge/last_test-26.07.2025_04:50_UTC+3-blue)
+  ![License](https://img.shields.io/github/license/xsh-01/ESET-KeyGen)
 
 
 # ESET-KeyGen
